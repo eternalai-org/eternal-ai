@@ -95,14 +95,15 @@ Eternal AI is free to try. Free usage and premium interactions may have limits.
 
 ### 🧑‍💻 Character API
 
-Bring Eternal characters into your own bot, game or app over plain HTTP. The [Character API](https://eternalai.org/api) gives you the same catalog as the app — 1,100+ characters, 2,200+ scenes and 40+ Flings comics — with one-to-one chat (text, photos and videos), interactive scenes and subscriptions.
+Bring Eternal characters into your own bot, game or app over plain HTTP. The [Character API](https://eternalai.org/api) gives you the same catalog as the app — 1,100+ characters, 2,200+ scenes and 40+ Flings comics — with one-to-one chat (text, photos and videos), song generation in supported character and scene chats, interactive scenes and subscriptions.
 
 - Personal keys for your own use, Partner keys for apps with their own users (each end user gets their own chat history)
+- [Try it yourself](https://eternalai.org/api): create a Personal key and chat in your browser, unlock media and choose a subscription
 - Quickstart in cURL, JavaScript and Python
 - Building with an AI agent? Give it [`SKILL.md`](https://eternalai.org/api/SKILL.md) and say what you want to build
 - Using Postman or a code generator? Import the [OpenAPI spec](https://eternalai.org/api/openapi.json)
 - Dashboard for keys, usage, transactions and top-ups
-- Free messages to start
+- Personal keys share your Eternal account's per-character free messages; Partner end users need a subscription to chat
 
 [![Eternal AI Character API](media-kit/app/character-api.png)](https://eternalai.org/api)
 
